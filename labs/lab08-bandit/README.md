@@ -1,22 +1,36 @@
 # Lab 8 — Bandit 0–12, and your first bash script
 
-Machine: Lenovo Windows 11 
-Date: 06.12.2026
-
-## What I did
-```
-<command>
-<output, trimmed>
-```
-
-## Result
+\# Lab 8 — Bandit 0–12
 
 
 
-## What did not work the first time
+| Level | Command | Reasoning |
 
+|-------|---------|-----------|
 
+| 0 | `ssh bandit0@bandit.labs.overthewire.org -p 2220` | The server listens on 2220, not the default 22, so the port has to be given with -p. |
 
-## Evidence
+| 1 | `<ls -alps>; <cat readme>` | first command lists the directory and -alps is a combo of ls - l, ls -a, ls -p, ls -s; cat connects files and prints on the standard output (the 'readme' file) |
 
-- [evidence/](evidence/) — 
+| 2 | `` | |
+
+| 3 | | |
+
+| 4 | | |
+
+| 5 | | |
+
+| 6 | | |
+
+| 7 | | |
+
+| 8 | | |
+
+| 9 | | |
+
+| 10 | | |
+
+| 11 | | |
+
+| 12 | `…` | … |
+
