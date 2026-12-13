@@ -1,0 +1,15 @@
+1) Get-Command *service*, Get-Help Stop-Service
+2) Get-Help Get-Command, Get-Command
+3) Get-Help Get-ChildItem
+4) Get-Help Get-ChildItem
+5) Get-Help Get-Command, Get-Command
+6) Get-Help Get-Content, Get-Item, Get-Content 
+7) Get-Help 
+8) Get-Help Get-Process, Get-Process
+9) Get-Process
+10)
+11)
+12)
+13)
+14)
+15)
