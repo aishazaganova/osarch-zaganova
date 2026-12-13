@@ -11,7 +11,7 @@ Date:10.12.2026
 
 \*\*Answer:\*\* cmdlet 'Stop-Service', parameter 'Force'
 
-\*\*Path:\*\* `Get-Command \\\\\\\*service\\\\\\\*` → `Get-Help Stop-Service -Examples` → `Get-Help Stop-Service -Parameter Force`
+\*\*Path:\*\* `Get-Command *service*` → `Get-Help Stop-Service -Examples` → `Get-Help Stop-Service -Parameter Force`
 
 
 
